@@ -8,7 +8,15 @@
 
   <meta
     name="description"
-    content="Make Over Beauty Salon in Mahim, Mumbai. Beauty, hair, skin care, manicure and waxing services."
+    content="Make Over Beauty Salon — Beauty, hair, skin care, manicure and body waxing services in Mahim, Mumbai."
+  >
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
   >
 
   <link rel="stylesheet" href="style.css">
@@ -16,244 +24,622 @@
 
 <body>
 
-  <!-- Custom Cursor -->
+  <!-- CURSOR -->
   <div class="cursor"></div>
-  <div class="cursor-blur"></div>
+  <div class="cursor-ring"></div>
 
-  <!-- Navigation -->
+
+  <!-- NAVBAR -->
+
   <header class="navbar">
-    <div class="logo">MAKE <span>OVER</span></div>
 
-    <nav>
-      <a href="#home">Home</a>
+    <a href="#home" class="brand">
+      <span>MAKE</span>
+      <strong>OVER</strong>
+    </a>
+
+    <nav class="nav-links">
       <a href="#about">About</a>
       <a href="#services">Services</a>
       <a href="#reviews">Reviews</a>
       <a href="#contact">Contact</a>
     </nav>
 
-    <a href="tel:07021266008" class="nav-btn">
-      Book Now
+    <a href="#services" class="nav-book">
+      Book Appointment
     </a>
+
+    <button class="menu-btn" aria-label="Open menu">
+      <span></span>
+      <span></span>
+    </button>
+
   </header>
 
 
+  <!-- MOBILE MENU -->
+
+  <div class="mobile-menu">
+
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+
+    <a href="#services" class="mobile-book">
+      Book Appointment
+    </a>
+
+  </div>
+
+
   <!-- HERO -->
-  <section id="home" class="hero">
 
-    <div class="hero-content">
+  <main>
 
-      <p class="eyebrow">BEAUTY • HAIR • SKIN</p>
+    <section class="hero" id="home">
 
-      <h1>
-        Your Beauty.
-        <br>
-        <span>Our Expertise.</span>
-      </h1>
+      <div class="hero-noise"></div>
 
-      <p class="hero-text">
-        Experience professional beauty and salon services
-        in the heart of Mahim, Mumbai.
-      </p>
+      <div class="hero-copy">
 
-      <div class="hero-buttons">
-        <a href="#services" class="primary-btn">
-          Explore Services
-        </a>
+        <div class="hero-label">
+          <span></span>
+          BEAUTY SALON · MAHIM · MUMBAI
+        </div>
 
-        <a href="tel:07021266008" class="secondary-btn">
-          Call Now
-        </a>
-      </div>
+        <h1>
+          Your beauty,
+          <em>reimagined.</em>
+        </h1>
 
-    </div>
+        <p>
+          A beauty experience designed around you —
+          from hair and skin care to manicure and
+          body waxing.
+        </p>
 
+        <div class="hero-actions">
 
-    <!-- 3D BEAUTY ORB -->
-    <div class="hero-3d">
+          <a href="#services" class="btn btn-dark">
+            Explore Services
+            <span>↗</span>
+          </a>
 
-      <div class="orb">
+          <a href="tel:07021266008" class="text-link">
+            Call 070212 66008
+          </a>
 
-        <div class="orb-inner"></div>
-
-        <div class="floating-ring ring-1"></div>
-        <div class="floating-ring ring-2"></div>
-        <div class="floating-ring ring-3"></div>
+        </div>
 
       </div>
 
-      <div class="orb-glow"></div>
 
-    </div>
+      <!-- 3D VISUAL -->
 
-  </section>
+      <div class="hero-visual">
 
+        <div class="visual-glow"></div>
 
-  <!-- ABOUT -->
-  <section id="about" class="section about">
+        <div class="beauty-orb">
 
-    <div class="section-number">01</div>
+          <div class="orb-shine"></div>
 
-    <div>
-      <p class="eyebrow">ABOUT US</p>
+          <div class="orb-ring ring-a"></div>
+          <div class="orb-ring ring-b"></div>
+          <div class="orb-ring ring-c"></div>
 
-      <h2>
-        Beauty that makes
-        <span>you feel confident.</span>
-      </h2>
+          <div class="orb-letter">
+            M
+          </div>
 
-      <p class="description">
-        Make Over Beauty Salon is a beauty parlour located in
-        Mahim, Mumbai, offering professional beauty and salon
-        services in a welcoming environment.
-      </p>
+        </div>
 
-      <div class="rating">
-        <strong>3.8</strong>
-        <span>★</span>
-        <p>34 Google Reviews</p>
+        <div class="floating-tag tag-top">
+          <span>01</span>
+          BEAUTY
+        </div>
+
+        <div class="floating-tag tag-bottom">
+          MAHIM · MUMBAI
+        </div>
+
       </div>
-    </div>
-
-  </section>
 
 
-  <!-- SERVICES -->
-  <section id="services" class="section services">
+      <div class="scroll-indicator">
+        <span>SCROLL TO DISCOVER</span>
+        <div></div>
+      </div>
 
-    <div class="section-heading">
-      <p class="eyebrow">WHAT WE OFFER</p>
-
-      <h2>
-        Our <span>Services</span>
-      </h2>
-    </div>
+    </section>
 
 
-    <div class="service-grid">
+    <!-- INTRO -->
 
-      <div class="service-card">
+    <section class="intro section" id="about">
+
+      <div class="section-meta">
         <span>01</span>
-        <h3>Hair Care</h3>
-        <p>
-          Professional hair care services designed
-          to refresh your look.
-        </p>
+        <p>THE MAKE OVER</p>
       </div>
 
+      <div class="intro-grid">
 
-      <div class="service-card">
+        <div class="intro-title reveal">
+
+          <p class="small-title">
+            MORE THAN A SALON
+          </p>
+
+          <h2>
+            Beauty is not
+            <em>one-size-fits-all.</em>
+          </h2>
+
+        </div>
+
+
+        <div class="intro-text reveal">
+
+          <p>
+            Make Over Beauty Salon is a beauty parlour
+            in Mahim, Mumbai, created for people who
+            want to look their best and feel even better.
+          </p>
+
+          <p>
+            From everyday beauty care to moments when
+            you want a complete make over, our salon
+            offers a welcoming space for your beauty
+            routine.
+          </p>
+
+          <div class="rating-box">
+
+            <strong>3.8</strong>
+
+            <div>
+              <div class="stars">★★★★★</div>
+              <small>34 Google Reviews</small>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- SERVICES -->
+
+    <section class="services section" id="services">
+
+      <div class="section-meta light">
         <span>02</span>
-        <h3>Skin Care</h3>
-        <p>
-          Beauty and skin care services for a
-          fresh and confident appearance.
-        </p>
+        <p>BEAUTY MENU</p>
       </div>
 
 
-      <div class="service-card">
+      <div class="services-heading reveal">
+
+        <p class="small-title">
+          FIND YOUR SIGNATURE
+        </p>
+
+        <h2>
+          Made for your
+          <em>moment.</em>
+        </h2>
+
+      </div>
+
+
+      <div class="service-list">
+
+
+        <!-- SERVICE 1 -->
+
+        <article
+          class="service-row reveal"
+          data-service="Hair Care"
+        >
+
+          <div class="service-number">
+            01
+          </div>
+
+          <div class="service-name">
+            <h3>Hair Care</h3>
+            <p>Refresh · Style · Care</p>
+          </div>
+
+          <div class="service-description">
+            Professional hair care services
+            to refresh your look.
+          </div>
+
+          <button
+            class="service-book"
+            onclick="bookAppointment('Hair Care')"
+          >
+            Book
+            <span>↗</span>
+          </button>
+
+        </article>
+
+
+        <!-- SERVICE 2 -->
+
+        <article
+          class="service-row reveal"
+          data-service="Skin Care"
+        >
+
+          <div class="service-number">
+            02
+          </div>
+
+          <div class="service-name">
+            <h3>Skin Care</h3>
+            <p>Glow · Refresh · Care</p>
+          </div>
+
+          <div class="service-description">
+            Beauty and skin care services for
+            a fresh, confident appearance.
+          </div>
+
+          <button
+            class="service-book"
+            onclick="bookAppointment('Skin Care')"
+          >
+            Book
+            <span>↗</span>
+          </button>
+
+        </article>
+
+
+        <!-- SERVICE 3 -->
+
+        <article
+          class="service-row reveal"
+          data-service="Body Waxing"
+        >
+
+          <div class="service-number">
+            03
+          </div>
+
+          <div class="service-name">
+            <h3>Body Waxing</h3>
+            <p>Smooth · Clean · Confident</p>
+          </div>
+
+          <div class="service-description">
+            Professional body waxing for a
+            smooth and polished feel.
+          </div>
+
+          <button
+            class="service-book"
+            onclick="bookAppointment('Body Waxing')"
+          >
+            Book
+            <span>↗</span>
+          </button>
+
+        </article>
+
+
+        <!-- SERVICE 4 -->
+
+        <article
+          class="service-row reveal"
+          data-service="Manicure"
+        >
+
+          <div class="service-number">
+            04
+          </div>
+
+          <div class="service-name">
+            <h3>Manicure</h3>
+            <p>Polish · Detail · Finish</p>
+          </div>
+
+          <div class="service-description">
+            Give your hands a polished,
+            beautiful finish.
+          </div>
+
+          <button
+            class="service-book"
+            onclick="bookAppointment('Manicure')"
+          >
+            Book
+            <span>↗</span>
+          </button>
+
+        </article>
+
+      </div>
+
+
+      <div class="service-note">
+        * Service availability and pricing can be confirmed
+        directly with the salon.
+      </div>
+
+    </section>
+
+
+    <!-- EXPERIENCE -->
+
+    <section class="experience section">
+
+      <div class="section-meta">
         <span>03</span>
-        <h3>Body Waxing</h3>
-        <p>
-          Smooth and professional body waxing
-          services.
-        </p>
+        <p>THE EXPERIENCE</p>
       </div>
 
 
-      <div class="service-card">
+      <div class="experience-content reveal">
+
+        <div class="experience-circle">
+          <span>MAKE</span>
+          <strong>OVER</strong>
+        </div>
+
+        <div class="experience-copy">
+
+          <p class="small-title">
+            YOUR TIME · YOUR LOOK · YOUR MOMENT
+          </p>
+
+          <h2>
+            Step in.
+            <em>Stand out.</em>
+          </h2>
+
+          <p>
+            Take a moment for yourself and leave
+            feeling refreshed, confident and ready
+            for whatever comes next.
+          </p>
+
+          <button
+            class="outline-book"
+            onclick="bookAppointment('General Appointment')"
+          >
+            Start Your Make Over
+            <span>↗</span>
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- REVIEWS -->
+
+    <section class="reviews section" id="reviews">
+
+      <div class="section-meta">
         <span>04</span>
-        <h3>Manicure</h3>
-        <p>
-          Give your hands a polished and
-          beautiful finish.
-        </p>
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- REVIEWS -->
-  <section id="reviews" class="section reviews">
-
-    <p class="eyebrow">CLIENT LOVE</p>
-
-    <h2>
-      What our <span>clients say</span>
-    </h2>
-
-
-    <div class="review-grid">
-
-      <div class="review-card">
-        <div class="stars">★★★★★</div>
-
-        <p>
-          "Great hair and skin care services
-          with very friendly staff."
-        </p>
+        <p>CLIENT NOTES</p>
       </div>
 
 
-      <div class="review-card">
-        <div class="stars">★★★★★</div>
+      <div class="reviews-heading reveal">
 
-        <p>
-          "Been visiting their place for six years.
-          Very good salon services."
+        <p class="small-title">
+          REAL WORDS
         </p>
+
+        <h2>
+          Loved by
+          <em>our clients.</em>
+        </h2>
+
       </div>
 
-    </div>
 
-  </section>
-
-
-  <!-- CONTACT -->
-  <section id="contact" class="contact">
-
-    <p class="eyebrow">VISIT US</p>
-
-    <h2>
-      Ready for your
-      <span>Make Over?</span>
-    </h2>
-
-    <p>
-      Shop No 1, Swatantryaveer Savarkar Rd,<br>
-      Near Hinduja Hospital, Opp. Kataria Colony,<br>
-      Mahim (W), Shivaji Park, Mumbai – 400016
-    </p>
+      <div class="review-grid">
 
 
-    <a href="tel:07021266008" class="contact-btn">
-      070212 66008
-    </a>
+        <article class="review-card reveal">
 
-    <a
-      href="https://www.google.com/maps/search/?api=1&query=Make+Over+Beauty+Salon+Mahim+Mumbai"
-      target="_blank"
-      class="map-btn"
-    >
-      Get Directions →
-    </a>
+          <div class="quote-mark">
+            “
+          </div>
 
-  </section>
+          <p>
+            Great hair and skin care services
+            with very friendly staff.
+          </p>
+
+          <div class="review-bottom">
+            <span>GOOGLE REVIEW</span>
+            <span>★★★★★</span>
+          </div>
+
+        </article>
+
+
+        <article class="review-card review-featured reveal">
+
+          <div class="quote-mark">
+            “
+          </div>
+
+          <p>
+            Been visiting their place for six years.
+            Very very good Salon Services.
+          </p>
+
+          <div class="review-bottom">
+            <span>GOOGLE REVIEW</span>
+            <span>★★★★★</span>
+          </div>
+
+        </article>
+
+
+        <div class="review-score reveal">
+
+          <strong>3.8</strong>
+
+          <span>★</span>
+
+          <p>
+            Based on<br>
+            34 Google Reviews
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- LOCATION -->
+
+    <section class="location section" id="contact">
+
+      <div class="section-meta light">
+        <span>05</span>
+        <p>FIND US</p>
+      </div>
+
+
+      <div class="location-grid reveal">
+
+        <div class="location-title">
+
+          <p class="small-title">
+            COME SAY HELLO
+          </p>
+
+          <h2>
+            Your next
+            <em>make over</em>
+            starts here.
+          </h2>
+
+        </div>
+
+
+        <div class="location-info">
+
+          <div class="info-block">
+
+            <span>ADDRESS</span>
+
+            <p>
+              Shop No 1, Swatantryaveer Savarkar Rd,<br>
+              Near Hinduja Hospital,<br>
+              Opp. Kataria Colony,<br>
+              Mahim (W), Shivaji Park,<br>
+              Mumbai, Maharashtra 400016
+            </p>
+
+          </div>
+
+
+          <div class="info-block">
+
+            <span>PHONE</span>
+
+            <a href="tel:07021266008">
+              070212 66008
+            </a>
+
+          </div>
+
+
+          <div class="location-buttons">
+
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Make+Over+Beauty+Salon+Mahim+Mumbai"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-light"
+            >
+              Get Directions ↗
+            </a>
+
+            <button
+              onclick="bookAppointment('General Appointment')"
+              class="location-whatsapp"
+            >
+              WhatsApp Us
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- FINAL CTA -->
+
+    <section class="final-cta">
+
+      <div class="cta-orb"></div>
+
+      <p class="small-title">
+        READY WHEN YOU ARE
+      </p>
+
+      <h2>
+        Make your
+        <em>moment.</em>
+      </h2>
+
+      <p>
+        Book your appointment directly on WhatsApp.
+      </p>
+
+      <button
+        onclick="bookAppointment('General Appointment')"
+        class="big-book"
+      >
+        Book Appointment
+        <span>↗</span>
+      </button>
+
+    </section>
+
+  </main>
 
 
   <!-- FOOTER -->
+
   <footer>
 
-    <div class="logo">
-      MAKE <span>OVER</span>
-    </div>
+    <a href="#home" class="brand">
+      <span>MAKE</span>
+      <strong>OVER</strong>
+    </a>
 
     <p>
-      © 2026 Make Over Beauty Salon. All rights reserved.
+      Beauty Salon · Mahim · Mumbai
     </p>
+
+    <a href="tel:07021266008">
+      070212 66008
+    </a>
 
   </footer>
 
